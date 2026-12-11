@@ -77,3 +77,18 @@ capabilities:
     source: https://github.com/zhuzhangxue/wechat-chat-export
     details: skills/wechat-chat-export-local-asr.md
     verification: reproduced
+
+  - id: shelf-design
+    name: Shelf Index Desktop Design Guidelines
+    category: desktop-design
+    description: >
+      Refine a Windows Rainmeter desktop using the MonographShelf v3
+      layout, wallpaper-inspired colors, bilingual typography, and
+      checks for readability and interaction stability.
+    tags:
+      - windows
+      - rainmeter
+      - editorial-design
+      - typography
+    details: skills/shelf-design.md
+    verification: used-in-project
